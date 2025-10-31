@@ -1,0 +1,14 @@
+[Unit]
+Description=ff_party
+After=network.target
+
+[Service]
+ExecStart=/home/ubuntu/ff_party/run_service.sh
+WorkingDirectory=/usr/local/bin
+StandardOutput=journal
+StandardError=journal
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+
